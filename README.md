@@ -1,4 +1,4 @@
-# Distributed Rate Limiter
+# distributed_rate_limiter
 
 **Author and maintainer:** Rohit Rohilla  
 **Repository:** [rohitrohilla58/distributed-rate-limiter](https://github.com/rohitrohilla58/distributed-rate-limiter)
