@@ -1,0 +1,12 @@
+/build/
+/build-*/
+/.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.log
+*.csv
+*.prof
+.DS_Store
+Thumbs.db
