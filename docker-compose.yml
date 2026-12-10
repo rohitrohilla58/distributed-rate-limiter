@@ -1,7 +1,7 @@
 services:
   redis:
     image: redis:7-alpine
-    container_name: distributed-rate-limiter-redis
+    container_name: distributed_rate_limiter-redis
     restart: unless-stopped
     ports:
       - "6379:6379"
