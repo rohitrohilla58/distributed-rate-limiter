@@ -1,5 +1,8 @@
 # Distributed Rate Limiter
 
+**Author and maintainer:** Rohit Rohilla  
+**Repository:** [rohitrohilla58/distributed-rate-limiter](https://github.com/rohitrohilla58/distributed-rate-limiter)
+
 A C++17 implementation of local and distributed token-bucket rate limiting. The project demonstrates thread-safe request accounting, sharded in-memory state, Redis-backed shared limits, Lua atomic operations, and Redis lease-based leader election.
 
 ## Features
@@ -70,9 +73,9 @@ A Redis key represents a TTL lease. Each acquisition uses a distinct lease token
 
 The repository includes in-memory, Redis, and lock-contention benchmark executables. Results depend on compiler, hardware, Redis topology, and workload; measure on the target environment rather than treating sample results as guarantees.
 
-## Attribution and license
+## Author, attribution, and license
 
-This repository is a fork/derivative of [Dikshu015/distributed-rate-limiter](https://github.com/Dikshu015/distributed-rate-limiter). The upstream project is licensed under the MIT License. Its original copyright and license notice are retained in `LICENSE`. Changes and additional work in this repository should be documented separately.
+**Project owner and maintainer: Rohit Rohilla.** This repository is maintained under the GitHub account [rohitrohilla58](https://github.com/rohitrohilla58). The codebase incorporates work from the earlier [Dikshu015/distributed-rate-limiter](https://github.com/Dikshu015/distributed-rate-limiter) repository. The original MIT copyright and license notice is retained in `LICENSE`, as required by that license. Contributions and modifications made in this repository are maintained by Rohit Rohilla.
 
 ## Disclaimer
 
